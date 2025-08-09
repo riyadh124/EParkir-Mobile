@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "/Users/riyadh/Documents/project/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Volumes/RiyadhSSD/android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Volumes/RiyadhSSD/Documents/project/project_flutter/e_ticket_apps/android/app/.cxx/Debug/486x3i25/x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Volumes/RiyadhSSD/android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Volumes/RiyadhSSD/Documents/project/project_flutter/e_ticket_apps/android/app/.cxx/Debug/486x3i25/x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}

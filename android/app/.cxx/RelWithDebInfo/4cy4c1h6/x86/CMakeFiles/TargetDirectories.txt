@@ -1,0 +1,2 @@
+/Volumes/RiyadhSSD/Documents/project/project_flutter/e_ticket_apps/android/app/.cxx/RelWithDebInfo/4cy4c1h6/x86/CMakeFiles/edit_cache.dir
+/Volumes/RiyadhSSD/Documents/project/project_flutter/e_ticket_apps/android/app/.cxx/RelWithDebInfo/4cy4c1h6/x86/CMakeFiles/rebuild_cache.dir
